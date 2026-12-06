@@ -1,42 +1,39 @@
-# Updated: 2026-12-06 11:32:05 (MSK)
-# Total proxies: 38
+# Updated: 2026-12-06 20:39:28 (MSK)
+# Total proxies: 35
 # Sources: ProxyMTProto, TProxyRU
 
-tg://proxy?server=matrixxx.vipPort:&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970@ProxyMTProto
-tg://proxy?server=m2.badwwiwn.winPort:&port=443&secret=eed2331bea788cb6fbec8a0e0fe4b17c80706574726f766963682e7275@TProxyRU
-tg://proxy?server=unlimited.maxvpn.mePort:&port=443&secret=eee613e5ad5a715b314a795b63ef63c0467777772e6d6963726f736f66742e636f6d@TProxyRU
-tg://proxy?server=—&port=443&secret=ваше
-tg://proxy?server=reborn.rebirthconnect.comPort:&port=443&secret=eeabb5c5430f2510e43863f9b6284f97b37265626f726e2e72656269727468636f6e6e6563742e636f6d@TProxyRU
-tg://proxy?server=UnknownPort:&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d@ProxyMTProto
 tg://proxy?server=matrixxx.wtfPort:&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466@ProxyMTProto
-tg://proxy?server=max.kimt.clickPort:&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b@ProxyMTProto
-tg://proxy?server=UnknownPort:&port=443&secret=eebec6acb2a5464709485d7cbeedd8612b686f66662e7275@ProxyMTProto
-tg://proxy?server=matrixxx.vipPort:&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970@TProxyRU
+tg://proxy?server=UnknownPort:&port=443&secret=ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b@ProxyMTProto
 tg://proxy?server=UnknownPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
-tg://proxy?server=proxtstar.livePort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
-tg://proxy?server=teledomen.lolPort:&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d@ProxyMTProto
-tg://proxy?server=85.133.196.18Port:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@TProxyRU
-tg://proxy?server=support.infinityhalo.co.uk.Port:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@TProxyRU
-tg://proxy?server=65.109.106.132Port:&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0@ProxyMTProto
-tg://proxy?server=UnknownPort:&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
-tg://proxy?server=Rudmoain.co.uk.Port:&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d@TProxyRU
-tg://proxy?server=UnknownPort:&port=443&secret=ede6397df0e9f9e084513bc792cc4250@ProxyMTProto
-tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
-tg://proxy?server=ving.mozitop.co.ukPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
-tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
-tg://proxy?server=nordpixel.xyzPort:&port=443&secret=dde0e39dadb2ca7c9d4a1a1e3bdcf5f068@TProxyRU
-tg://proxy?server=max.kimt.clickPort:&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b@TProxyRU
-tg://proxy?server=web.chanchoalhombro.clPort:&port=443&secret=ddd0c1c158978eccf44adf545e238f31d8@ProxyMTProto
-tg://proxy?server=freeconnect.lolPort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275🇷🇺
-tg://proxy?server=85.133.196.12Port:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@TProxyRU
-tg://proxy?server=ving.mozitop.co.ukPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@TProxyRU
-tg://proxy?server=Speed-speed.co.uk.Port:&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d@TProxyRU
-tg://proxy?server=85.133.196.35Port:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ🇷🇺
-tg://proxy?server=ultraproxy.shopPort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
-tg://proxy?server=—&port=443&secret=your
-tg://proxy?server=65.109.248.130Port:&port=7980&secret=8O6wvZrcT9SpOZTuOyohaw@TProxyRU
 tg://proxy?server=UnknownPort:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=matrixxx.vipPort:&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970@TProxyRU
+tg://proxy?server=65.109.106.132Port:&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
+tg://proxy?server=free-vpn-maxvpn.maxvpn.mePort:&port=2053&secret=eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d@TProxyRU
+tg://proxy?server=tg.danvork.suPort:&port=443&secret=ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375@TProxyRU
+tg://proxy?server=gram.blogPort:&port=853&secret=ee695c0e4188358e4ebb6d7a489185f6a96d742e6772616d2e796f75@ProxyMTProto
+tg://proxy?server=reborn.rebirthconnect.comPort:&port=443&secret=eeabb5c5430f2510e43863f9b6284f97b37265626f726e2e72656269727468636f6e6e6563742e636f6d@TProxyRU
+tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
+tg://proxy?server=85.133.196.35Port:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@TProxyRU
+tg://proxy?server=ccc.horizon555.co.ukPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@TProxyRU
+tg://proxy?server=135.126.63.100Port:&port=443&secret=ee7f777ec3324d27248947a8792c016690706574726f766963682e7275@TProxyRU
+tg://proxy?server=UnknownPort:&port=4455&secret=dd104462821249bd7ac519130220c25d09@ProxyMTProto
+tg://proxy?server=max.kimt.clickPort:&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b@TProxyRU
+tg://proxy?server=135.181.74.189Port:&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0@ProxyMTProto
+tg://proxy?server=nordpixel.xyzPort:&port=443&secret=dde0e39dadb2ca7c9d4a1a1e3bdcf5f068@TProxyRU
+tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
+tg://proxy?server=85.133.196.10Port:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@TProxyRU
+tg://proxy?server=ir-ir.nis3.roPort:&port=443&secret=ddbc7a4294965352b317357f5858fbd760@ProxyMTProto
 tg://proxy?server=you.1py.irPort:&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b@TProxyRU
 tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
-tg://proxy?server=UnknownPort:&port=4455&secret=dd104462821249bd7ac519130220c25d09@ProxyMTProto
-tg://proxy?server=ccc.horizon555.co.ukPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@TProxyRU
+tg://proxy?server=ving.mozitop.co.ukPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=85.133.219.24Port:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=Speed-speed.co.uk.Port:&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d@TProxyRU
+tg://proxy?server=85.133.196.35Port:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ🇷🇺
+tg://proxy?server=support.infinityhalo.co.uk.Port:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@TProxyRU
+tg://proxy?server=—&port=443&secret=ваше
+tg://proxy?server=ving.mozitop.co.ukPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@TProxyRU
+tg://proxy?server=85.133.196.12Port:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@TProxyRU
+tg://proxy?server=UnknownPort:&port=443&secret=ee7f777ec3324d27248947a8792c016690706574726f766963682e7275@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d@ProxyMTProto
