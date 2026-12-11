@@ -1,28 +1,29 @@
-# Updated: 2026-12-11 04:06:19 (MSK)
-# Total proxies: 24
+# Updated: 2026-12-11 19:53:41 (MSK)
+# Total proxies: 25
 # Sources: ProxyMTProto, TProxyRU
 
 tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
-tg://proxy?server=UnknownPort:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
-tg://proxy?server=aaa.pikov.onlinePort:&port=443&secret=eef5e5f9cdd1221f3e3664ab39ee24a8186161612e70696b6f762e6f6e6c696e65@ProxyMTProto
-tg://proxy?server=UnknownPort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
-tg://proxy?server=web.surfvpn.appPort:&port=443&secret=dd05b342dcb709535a19824bfd67995ed3@ProxyMTProto
 tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
-tg://proxy?server=ivorydelta.baysolar.clickPort:&port=443&secret=eeb9478930caeb94cf2d4cc1841cc587bf69766f727964656c74612e626179736f6c61722e636c69636b@ProxyMTProto
-tg://proxy?server=UnknownPort:&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b@ProxyMTProto
-tg://proxy?server=orchidpixel.paperteapot.comPort:&port=8443&secret=eed22d2bd417f77da839bd92a4a00f0cab6f7263686964706978656c2e7061706572746561706f742e636f6d@ProxyMTProto
-tg://proxy?server=UnknownPort:&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
-tg://proxy?server=95.217.193.223Port:&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0@ProxyMTProto
-tg://proxy?server=otter.sorrelbay.xyz&port=8443&secret=eefc98fa5e7b3ea64e5a098c9563a80eed6f747465722e736f7272656c6261792e78797a
+tg://proxy?server=drift.velvetwindow.ccPort:&port=8443&secret=eec1ab0b1065a44903830154f02147de2564726966742e76656c76657477696e646f772e6363@ProxyMTProto
+tg://proxy?server=85.133.219.25Port:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=85.133.219.26Port:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
 tg://proxy?server=UnknownPort:&port=8443&secret=dd104462821249bd7ac519130220c25d09@ProxyMTProto
-tg://proxy?server=glademoon.kelpmoor.xyz&port=443&secret=eefc98fa5e7b3ea64e5a098c9563a80eed676c6164656d6f6f6e2e6b656c706d6f6f722e78797a
-tg://proxy?server=UnknownPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
-tg://proxy?server=UnknownPort:&port=4455&secret=dd104462821249bd7ac519130220c25d09@ProxyMTProto
-tg://proxy?server=veltruni.online&port=443&secret=eeb37be2ee4aa012e23635da8e66f86d0576656c7472756e692e6f6e6c696e65
-tg://proxy?server=—&port=443&secret=your
-tg://proxy?server=UnknownPort:&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d@ProxyMTProto
-tg://proxy?server=194.120.230.120Port:&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0@ProxyMTProto
+tg://proxy?server=tulip.kelpmoor.xyz&port=8443&secret=ee06300ec097115ce916c4bb9a148a3955706574726f766963682e7275
 tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
-tg://proxy?server=ir.planet35.comPort:&port=443&secret=dd9abba50e5313be58e5e1c7a2858b0376@ProxyMTProto
-tg://proxy?server=UnknownPort:&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c@ProxyMTProto
-tg://proxy?server=lastochka.lovePort:&port=443&secret=eecb0a02b1b5ce0e27138307ccf416856e686f66662e7275@ProxyMTProto
+tg://proxy?server=opal.baysolar.clickPort:&port=443&secret=ee35b77f4185bde986b7b7eb06888207b66f70616c2e626179736f6c61722e636c69636b@ProxyMTProto
+tg://proxy?server=dns.speed-benz.co.ukPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=auroraivory.sorrelbay.xyz&port=443&secret=ee06300ec097115ce916c4bb9a148a39556f7a6f6e2e7275
+tg://proxy?server=onyxcotton.ashwren.xyz&port=443&secret=ee06300ec097115ce916c4bb9a148a395562726f777365722e79616e6465782e7275
+tg://proxy?server=bimeh.my-moon.co.uk.Port:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d@ProxyMTProto
+tg://proxy?server=handmadeisf.irPort:&port=443&secret=7ddae5ef563e37c0c7e23c0b3300f287@ProxyMTProto
+tg://proxy?server=matrixxx.vipPort:&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
+tg://proxy?server=sunpalm.sorrelbay.xyz&port=8443&secret=ee06300ec097115ce916c4bb9a148a3955706574726f766963682e7275
+tg://proxy?server=217.60.252.225&port=443&secret=dddf3b8a760a51f2fd7c24f8a2fc26327f
+tg://proxy?server=delta.sorrelbay.xyzPort:&port=443&secret=ee639c86e8980a547e7797252e8649fb5562726f777365722e79616e6465782e7275@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=lastochka.cloudPort:&port=443&secret=eedc90f69e2749ebd0d019a5c8e6dfec2b686f66662e7275@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=quilllunar.paperteapot.comPort:&port=443&secret=eec1ab0b1065a44903830154f02147de257175696c6c6c756e61722e7061706572746561706f742e636f6d@ProxyMTProto
