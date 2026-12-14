@@ -1,33 +1,35 @@
-# Updated: 2026-12-13 17:08:05 (MSK)
-# Total proxies: 29
+# Updated: 2026-12-14 08:12:57 (MSK)
+# Total proxies: 31
 # Sources: ProxyMTProto, TProxyRU
 
-tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
-tg://proxy?server=ykima.davay.clickPort:&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b@ProxyMTProto
-tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
-tg://proxy?server=ultraproxy.shopPort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
-tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
-tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
-tg://proxy?server=coRal.velvetwindow.ccPort:&port=8443&secret=ee33533a05e7be2f20824c163f61985faa636f72616c2e76656c76657477696e646f772e6363@ProxyMTProto
 tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
-tg://proxy?server=haRvest.baysolar.clickPort:&port=443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6686172766573742e626179736f6c61722e636c69636b@ProxyMTProto
-tg://proxy?server=lightmeaDow.ashwren.xyzPort:&port=8443&secret=ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275@ProxyMTProto
-tg://proxy?server=orChid.kelpmoor.xyz&port=8443&secret=ee1bcb773581c1dda3ea34dea0705ac20b62726f777365722e79616e6465782e7275
-tg://proxy?server=miNT.ashwren.xyz&port=8443&secret=ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275
-tg://proxy?server=handmadeisf.irPort:&port=443&secret=7ddae5ef563e37c0c7e23c0b3300f287@ProxyMTProto
-tg://proxy?server=UnknownPort:&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
-tg://proxy?server=ir.solidaritysafaris.comPort:&port=443&secret=dd289040d74a78ece8a23e8d36a3d63d70@ProxyMTProto
-tg://proxy?server=spArK.paperteapot.comPort:&port=443&secret=ee33533a05e7be2f20824c163f61985faa737061726b2e7061706572746561706f742e636f6d@ProxyMTProto
-tg://proxy?server=proxtstar.livePort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
 tg://proxy?server=tHunder.ashwren.xyzPort:&port=8443&secret=ee19985ef4c0f2c3677c8296c771726d0062726f777365722e79616e6465782e7275@ProxyMTProto
-tg://proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b
+tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
+tg://proxy?server=Meadowsnow.sorrelbay.xyzPort:&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275@ProxyMTProto
+tg://proxy?server=matrixxx.vipPort:&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970@ProxyMTProto
+tg://proxy?server=65.109.11.103Port:&port=443&secret=dda67cd6add6276704167526bdea169979@ProxyMTProto
+tg://proxy?server=lightmeaDow.ashwren.xyzPort:&port=8443&secret=ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275@ProxyMTProto
+tg://proxy?server=ultraproxy.shopPort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=8443&secret=838619267a919dacbdef5e65f34a1043@ProxyMTProto
+tg://proxy?server=ottergLow.sorrelbay.xyzPort:&port=8443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6786170692e6f7a6f6e2e7275@ProxyMTProto
 tg://proxy?server=mkima.davay.click&port=443&secret=ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b
-tg://proxy?server=coBalt.sorrelbay.xyzPort:&port=8443&secret=ee2a72fc96a918d760d68fa48783cb17fe636f62616c742e736f7272656c6261792e78797a@ProxyMTProto
-tg://proxy?server=UnknownPort:&port=443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=thiSTle.paperteapot.com&port=8443&secret=ee3c8522eb08f052da4a79f1735474340974686973746c652e7061706572746561706f742e636f6d
+tg://proxy?server=web.surfvpn.appPort:&port=443&secret=dd05b342dcb709535a19824bfd67995ed3@ProxyMTProto
 tg://proxy?server=opalhorizOn.sorrelbay.xyz&port=443&secret=ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275
+tg://proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b
+tg://proxy?server=UnknownPort:&port=443&secret=ee60ebbcabdb276d7f300c633af3ae2449686f66662e7275@ProxyMTProto
 tg://proxy?server=UnknownPort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
-tg://proxy?server=dns.speed-benz.co.ukPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
 tg://proxy?server=lAUrelbamboo.sorrelbay.xyz&port=443&secret=ee1bcb773581c1dda3ea34dea0705ac20b617669746f2e7275
 tg://proxy?server=UnknownPort:&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b@ProxyMTProto
-tg://proxy?server=65.109.147.39Port:&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d@ProxyMTProto
+tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
+tg://proxy?server=UnknownPort:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=orChid.kelpmoor.xyz&port=8443&secret=ee1bcb773581c1dda3ea34dea0705ac20b62726f777365722e79616e6465782e7275
+tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
+tg://proxy?server=miNT.ashwren.xyz&port=8443&secret=ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275
+tg://proxy?server=—&port=443&secret=your
 tg://proxy?server=UnknownPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=85.133.219.16Port:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=cloveR.silkgalaxy.click&port=443&secret=ee3c8522eb08f052da4a79f17354743409636c6f7665722e73696c6b67616c6178792e636c69636b
+tg://proxy?server=bimeh.my-moon.co.uk.Port:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
