@@ -275,10 +275,74 @@ button:disabled {
     padding-left: 8px;
 }
 
+/* Блок уведомления о GitHub без VPN */
+.github-notice {
+    max-width: 460px;
+    margin: 20px auto 0;
+    padding: 16px 18px;
+    background: rgba(88, 166, 255, 0.06);
+    border: 1px solid rgba(88, 166, 255, 0.25);
+    border-radius: 16px;
+    text-align: left;
+}
+
+.github-notice-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #58a6ff;
+    margin-bottom: 6px;
+}
+
+.github-notice-desc {
+    font-size: 12px;
+    color: #c9d1d9;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.github-notice-desc strong {
+    color: #e6edf3;
+    font-weight: 500;
+}
+
+.github-notice-links {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.github-notice-btn {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #c9d1d9;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.github-notice-btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.github-notice-btn.primary {
+    color: #58a6ff;
+    background: rgba(88, 166, 255, 0.12);
+    border-color: rgba(88, 166, 255, 0.3);
+}
+
+.github-notice-btn.primary:hover {
+    background: rgba(88, 166, 255, 0.2);
+}
+
 /* SEO текстовый блок */
 .seo-text {
     max-width: 460px;
-    margin: 30px auto 20px;
+    margin: 20px auto 20px;
     padding: 24px;
     background: #161b22;
     border-radius: 20px;
@@ -347,6 +411,15 @@ button:disabled {
     }
     .faq-answer-inner {
         font-size: 12px;
+    }
+    .github-notice {
+        padding: 14px 16px;
+    }
+    .github-notice-title {
+        font-size: 13px;
+    }
+    .github-notice-desc {
+        font-size: 11px;
     }
     .seo-text {
         padding: 18px;
