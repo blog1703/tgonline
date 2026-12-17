@@ -14,13 +14,13 @@
     </script>
     <!-- ⬆⬆⬆ MICROSOFT CLARITY ⬆⬆⬆ -->
 
-    <title>Сервис подключения Telegram — актуальная информация и настройки</title>
+    <title>MTProto серверы для Telegram — актуальный список и быстрая настройка</title>
     <link rel="canonical" href="https://blog1703.github.io/tgonline/">
 
-    <meta name="description" content="Актуальная информация для пользователей Telegram. Быстрое получение параметров подключения, рекомендации по настройке и стабильной работе приложения.">
+    <meta name="description" content="Актуальный список MTProto-серверов для Telegram с автообновлением каждые 30 минут. Быстрая настройка соединения на Android, iOS и ПК при долгой загрузке или статусе «Соединение...».">
 
-    <meta property="og:title" content="Сервис подключения Telegram">
-    <meta property="og:description" content="Информация по настройке подключения и использованию Telegram.">
+    <meta property="og:title" content="MTProto серверы для Telegram — автообновляемый список">
+    <meta property="og:description" content="Свежие параметры MTProto для стабильного подключения в Telegram. Обновление списка каждые 30 минут.">
     <meta property="og:url" content="https://blog1703.github.io/tgonline/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Telegram Online">
@@ -28,8 +28,8 @@
     <meta property="og:image" content="https://blog1703.github.io/tgonline/logofinal.png">
 
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Сервис подключения Telegram">
-    <meta name="twitter:description" content="Актуальная информация по настройке подключения и работе Telegram.">
+    <meta name="twitter:title" content="MTProto серверы для Telegram — автообновляемый список">
+    <meta name="twitter:description" content="Актуальные MTProto-серверы для быстрой настройки соединения в Telegram.">
 
     <!-- FAQ Микроразметка для SEO -->
     <script type="application/ld+json">
@@ -42,7 +42,7 @@
           "name": "Что такое MTProto для Telegram?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "MTProto — это встроенная технология Telegram, которая позволяет подключаться к серверам через альтернативные узлы для повышения стабильности и скорости соединения."
+            "text": "MTProto — это встроенный протокол Telegram, который позволяет подключаться к мессенджеру через альтернативные серверы для более стабильного и быстрого соединения."
           }
         },
         {
@@ -50,23 +50,23 @@
           "name": "Как подключить MTProto в Telegram?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Нажмите кнопку «Получить connect», откройте сгенерированную ссылку и подтвердите подключение в приложении Telegram. Процесс занимает несколько секунд."
+            "text": "Нажмите кнопку «Получить сервер MTProto», затем нажмите «Подключить в Telegram» и подтвердите добавление параметров в открывшемся окне приложения."
           }
         },
         {
           "@type": "Question",
-          "name": "Почему может не работать?",
+          "name": "Что делать, если в Telegram висит «Соединение...» или «Обновление...»?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Отдельные серверы могут быть временно недоступны из-за нагрузки или технических работ. Просто нажмите кнопку ещё раз, чтобы получить новый connect."
+            "text": "Отдельные публичные серверы могут быть перегружены или временно недоступны. Нажмите кнопку ещё раз, чтобы получить следующий сервер из обновлённого списка."
           }
         },
         {
           "@type": "Question",
-          "name": "Нужно ли что-то устанавливать?",
+          "name": "Нужно ли устанавливать дополнительные программы?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Нет, MTProto работает напрямую внутри Telegram и не требует установки дополнительных приложений или настроек."
+            "text": "Нет, MTProto работает напрямую внутри официального приложения Telegram на Android, iOS, Windows, macOS и Linux и не затрагивает работу других приложений."
           }
         }
       ]
@@ -74,7 +74,7 @@
     </script>
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 
@@ -92,50 +92,50 @@
             </div>
 
             <div class="container">
-                <h1>MTProto для Telegram</h1>
+                <h1>MTProto серверы для Telegram</h1>
                 <p style="font-size: 14px; color: #8b949e; margin-bottom: 16px;">
-                    Актуальные MTProto с быстрым подключением и автоматическим обновлением списка.
+                    Автообновляемый список MTProto с быстрым подключением прямо в приложении.
                 </p>
-                <div class="sub">Нажмите кнопку, чтобы получить рабочий connect</div>
-                <div class="stats" id="statsArea">Загружено: <strong id="totalCount">—</strong> connect</div>
-                <button id="getProxyBtn">Получить рабочий connect</button>
+                <div class="sub">Нажмите кнопку, чтобы получить актуальный сервер</div>
+                <div class="stats" id="statsArea">Загружено: <strong id="totalCount">—</strong> серверов</div>
+                <button id="getProxyBtn">Получить сервер MTProto</button>
                 <div class="result-area" id="resultArea">
                     <div class="proxy-link" id="proxyLink">—</div>
                     <div class="flex-row">
-                        <button class="connect-button" id="connectBtn">Connect</button>
+                        <button class="connect-button" id="connectBtn">Подключить в Telegram</button>
                     </div>
-                    <div class="attempt-info" id="attemptInfo">Попытка <strong id="attemptNum">0</strong> из <strong id="totalNum">0</strong></div>
+                    <div class="attempt-info" id="attemptInfo">Вариант <strong id="attemptNum">0</strong> из <strong id="totalNum">0</strong></div>
                 </div>
                 <div class="status" id="statusMsg">Готово</div>
 
                 <div class="faq-section">
                     <div class="faq-item">
                         <div class="faq-question">
-                            Это официальная функция? <span>+</span>
+                            Это официальная функция Telegram? <span>+</span>
                         </div>
                         <div class="faq-answer">
                             <div class="faq-answer-inner">
-                                Да, Telegram поддерживает работу с дополнительными серверами через встроенные настройки.
+                                Да, Telegram поддерживает подключение через MTProto-серверы штатными средствами без сторонних приложений.
                             </div>
                         </div>
                     </div>
                     <div class="faq-item">
                         <div class="faq-question">
-                            Почему соединение может меняться? <span>+</span>
+                            Почему сервер может долго подключаться? <span>+</span>
                         </div>
                         <div class="faq-answer">
                             <div class="faq-answer-inner">
-                                Разные серверы могут иметь различную нагрузку. Вы можете выбрать другой вариант.
+                                Публичные серверы испытывают разную нагрузку. Если соединение не установилось за пару секунд, просто нажмите кнопку ещё раз для перехода к следующему варианту.
                             </div>
                         </div>
                     </div>
                     <div class="faq-item">
                         <div class="faq-question">
-                            Нужно ли что-то устанавливать? <span>+</span>
+                            Влияет ли это на другие приложения? <span>+</span>
                         </div>
                         <div class="faq-answer">
                             <div class="faq-answer-inner">
-                                Нет, используется стандартный функционал приложения Telegram.
+                                Нет, настройки действуют только внутри Telegram — банковские приложения, браузер и локальные сервисы работают в обычном режиме.
                             </div>
                         </div>
                     </div>
@@ -143,61 +143,63 @@
             </div>
 
             <div class="github-notice">
-                <div class="github-notice-title">Работает в РФ без VPN — сохраните в закладки</div>
+                <div class="github-notice-title">Стабильный доступ — сохраните в закладки</div>
                 <p class="github-notice-desc">
-                    Домен <strong>vercel.app</strong> часто режется провайдерами (ТСПУ).
-                    Свежие кликабельные серверы теперь выводятся прямо в корне репозитория на <strong>GitHub</strong> —
-                    он не попадает под блокировки и обновляется автоматически.
+                    Если веб-зеркало на <strong>vercel.app</strong> открывается с задержкой или нестабильно,
+                    свежая таблица серверов всегда доступна прямо в корне репозитория на <strong>GitHub</strong> —
+                    список обновляется автоматически каждые 30 минут.
                 </p>
                 <div class="github-notice-links">
-                    <a href="https://github.com/blog1703/tgonline" class="github-notice-btn primary" target="_blank" rel="noopener noreferrer">GitHub (серверы в корне)</a>
-                    <a href="https://blog1703.github.io/tgonline/" id="ghPagesLink" class="github-notice-btn" target="_blank" rel="noopener noreferrer">Веб-версия без VPN</a>
+                    <a href="https://github.com/blog1703/tgonline" class="github-notice-btn primary" target="_blank" rel="noopener noreferrer">GitHub (таблица в корне)</a>
+                    <a href="https://blog1703.github.io/tgonline/" id="ghPagesLink" class="github-notice-btn" target="_blank" rel="noopener noreferrer">Веб-версия на GitHub Pages</a>
                 </div>
             </div>
 
             <!-- SEO-текстовый блок для поисковых систем -->
             <section class="seo-text">
-                <h2>Что такое MTProto для Telegram</h2>
+                <h2>Что такое MTProto в Telegram</h2>
                 <p>
-                    MTProto — это технология, встроенная в Telegram, которая позволяет подключаться к серверам через альтернативные узлы.
-                    Она используется для повышения стабильности соединения и ускорения загрузки сообщений.
+                    MTProto — это собственный протокол шифрования и передачи данных, встроенный в Telegram.
+                    Подключение через альтернативные MTProto-серверы помогает стабилизировать работу мессенджера,
+                    ускорить загрузку чатов и медиафайлов при проблемах на маршруте провайдера.
                 </p>
 
+                <h2>Если Telegram завис на «Соединение...» или «Обновление...»</h2>
                 <p>
-                    В отличие от других решений, MTProto работает напрямую внутри Telegram и не требует установки дополнительных программ.
-                    Подключение занимает всего несколько секунд.
+                    Когда приложение долго не может установить связь с основными узлами, помогает быстрая смена
+                    сервера подключения. В отличие от системных решений, MTProto работает только внутри самого
+                    Telegram: не замедляет остальные программы, не мешает работе банковских приложений и практически
+                    не расходует заряд батареи.
                 </p>
 
-                <h2>Как подключить в Telegram</h2>
+                <h2>Как подключить MTProto на телефоне и ПК</h2>
                 <ol>
-                    <li>Нажмите кнопку «Получить рабочий connect»</li>
-                    <li>Откройте сгенерированную ссылку</li>
-                    <li>Подтвердите подключение в приложении Telegram</li>
+                    <li>Нажмите кнопку «Получить сервер MTProto» выше на странице.</li>
+                    <li>Кликните «Подключить в Telegram» или скопируйте ссылку нажатием по ней.</li>
+                    <li>Подтвердите применение настроек в появившемся окне приложения Telegram.</li>
                 </ol>
 
                 <p>
-                    После подключения Telegram автоматически начнёт использовать выбранный сервер.
-                    При необходимости вы можете получить новый вариант и переключиться.
+                    Параметры применяются мгновенно на Android, iPhone, Windows, macOS и Linux.
+                    Отключить или сменить сервер в любой момент можно в разделе
+                    <strong>Настройки → Данные и память → Настройки прокси</strong>.
                 </p>
 
-                <h2>Актуальный connect для Telegram</h2>
+                <h2>Как часто обновляется список серверов</h2>
                 <p>
-                    Список обновляется автоматически. Это позволяет использовать только актуальные и доступные серверы.
-                    Система проверяет работоспособность и исключает неактивные варианты.
+                    База обновляется автоматически каждые 30 минут: система собирает свежие узлы,
+                    проверяет корректность формата адреса, порта и ключа, убирает дубликаты и выводит
+                    самые новые варианты первыми. Точное время последнего обновления указано внизу страницы.
                 </p>
 
-                <h2>Преимущества использования MTProto</h2>
+                <h2>Почему выбранный сервер может не отвечать</h2>
                 <ul>
-                    <li>Быстрое подключение без дополнительных настроек</li>
-                    <li>Интеграция напрямую в Telegram</li>
-                    <li>Стабильная работа при высокой нагрузке</li>
-                    <li>Регулярное обновление списка серверов</li>
+                    <li>Высокая текущая нагрузка на конкретный публичный узел.</li>
+                    <li>Плановая перезагрузка или смена параметров на стороне владельца сервера.</li>
+                    <li>Особенности маршрутизации вашего мобильного или домашнего оператора.</li>
                 </ul>
-
-                <h2>Почему может не подключаться</h2>
                 <p>
-                    Иногда отдельные серверы могут быть временно недоступны из-за нагрузки или технических работ.
-                    В этом случае рекомендуется получить новый connect и повторить подключение.
+                    В таких случаях достаточно ещё раз нажать кнопку получения сервера и переключиться на следующий вариант из списка.
                 </p>
             </section>
 
@@ -216,12 +218,13 @@
 
     <footer class="site-footer">
         <div class="footer-container">
-            <div class="footer-text">Список обновляется автоматически</div>
+            <div class="footer-text">Список обновляется автоматически каждые 30 минут</div>
             <div class="update-time" id="updateTime"></div>
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js?v=2"></script>
 
 </body>
 </html>
+
