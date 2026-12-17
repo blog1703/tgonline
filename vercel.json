@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://blog1703.github.io/tgonline/$1",
+      "permanent": true
+    }
+  ]
+}
