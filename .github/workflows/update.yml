@@ -16,19 +16,19 @@ jobs:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
     steps:
       - uses: actions/checkout@v4
-      
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.10'
-      
+
       - run: pip install requests beautifulsoup4
-      
+
       - run: python update_proxies.py
-      
+
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Автоматическое обновление списка прокси"
-          file_pattern: "proxies.txt"
+          file_pattern: "proxies.txt README.md"
           commit_user_name: "github-actions[bot]"
           commit_user_email: "github-actions[bot]@users.noreply.github.com"
         env:
