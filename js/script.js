@@ -1,5 +1,5 @@
 (function () {
-    const PROXY_LIST_URL = 'https://blog1703.github.io/tgonline/proxies.txt';
+    const PROXY_LIST_URL = './proxies.txt';
     const FETCH_TIMEOUT = 10000;
     const AUTO_REFRESH_INTERVAL = 30 * 60 * 1000;
 
@@ -56,7 +56,8 @@
         const port = (params.get('port') || '').trim();
         const secret = (params.get('secret') || '').trim();
 
-        if (!server || server.toLowerCase() === 'unknown' || server.includes(':')) return false;
+        const colonCount = (server.match(/:/g) || []).length;
+        if (!server || server.toLowerCase() === 'unknown' || colonCount === 1) return false;
         const portNum = Number(port);
         if (!Number.isInteger(portNum) || portNum < 1 || portNum > 65535) return false;
         if (!secret || secret.includes('@')) return false;
@@ -149,11 +150,6 @@
 
         if (proxyLinkDiv) proxyLinkDiv.textContent = currentProxyUrl;
         if (attemptNumSpan) attemptNumSpan.textContent = currentIndex + 1;
-
-        if (connectBtn && connectBtn.tagName === 'A') {
-            connectBtn.removeAttribute('target');
-            connectBtn.href = currentProxyUrl;
-        }
 
         return true;
     }
