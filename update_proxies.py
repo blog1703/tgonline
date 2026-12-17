@@ -235,7 +235,7 @@ def main():
         print(f"   Время обновления: {time_str} (MSK)")
         print(f"   Источники: {', '.join(channels)}")
 
-        update_readme(unique_proxies, time_str, max_items=15)
+        update_readme(unique_proxies, time_str, max_items=30)
     else:
         print("\n❌ Прокси не найдены, файлы не обновлены")
 
