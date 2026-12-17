@@ -246,17 +246,4 @@
             item.parentElement.classList.toggle('active');
         });
     });
-
-    const burgerIcon = document.getElementById('burgerIcon');
-    const mobileMenu = document.getElementById('mobileMenu');
-    const closeMenu = document.getElementById('closeMenu');
-
-    if (burgerIcon && mobileMenu) {
-        const toggleMenu = () => mobileMenu.classList.toggle('show');
-        burgerIcon.addEventListener('click', toggleMenu);
-        if (closeMenu) closeMenu.addEventListener('click', toggleMenu);
-        mobileMenu.addEventListener('click', (e) => {
-            if (e.target === mobileMenu) toggleMenu();
-        });
-    }
 })();
