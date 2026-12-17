@@ -168,7 +168,8 @@
             const loaded = await loadProxies();
             if (getProxyBtn) {
                 getProxyBtn.disabled = false;
-                getProxyBtn.textContent = 'Получить рабочий connect';
+                getProxyBtn.textContent = 'Получить сервер MTProto';
+
             }
             if (!loaded) return;
         }
