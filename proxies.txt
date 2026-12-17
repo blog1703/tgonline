@@ -1,28 +1,29 @@
-# Updated: 2026-12-17 16:58:30 (MSK)
-# Total proxies: 24
+# Updated: 2026-12-17 21:54:15 (MSK)
+# Total proxies: 25
 # Sources: ProxyMTProto, TProxyRU
 
-tg://proxy?server=Fable.paperteapot.comPort:&port=443&secret=ee1450a7ccbe93c8527fda1cb3541f129b6661626c652e7061706572746561706f742e636f6d@ProxyMTProto
-tg://proxy?server=auroravalley.brenktech.comPort:&port=8443&secret=ee801b67c6a7ac77c031e32ba25b8381006175726f726176616c6c65792e6272656e6b746563682e636f6d@ProxyMTProto
-tg://proxy?server=harvestlunar.valencaroast.comPort:&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c686172766573746c756e61722e76616c656e6361726f6173742e636f6d@ProxyMTProto
-tg://proxy?server=sun.dornavolt.comPort:&port=8443&secret=eeacef3237ee0e341cde2b41542daced3173756e2e646f726e61766f6c742e636f6d@ProxyMTProto
-tg://proxy?server=UnknownPort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
-tg://proxy?server=lAKe.heronglade.space&port=443&secret=eeaf7f6f53296502f28927ec2998b1e6936c616b652e6865726f6e676c6164652e7370616365
-tg://proxy?server=figflora.brenktech.com&port=8443&secret=eed5333365c13229e0cc6430700259fb16666967666c6f72612e6272656e6b746563682e636f6d
-tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
-tg://proxy?server=UnknownPort:&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b@ProxyMTProto
-tg://proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665
-tg://proxy?server=UnknownPort:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
-tg://proxy?server=ultraproxy.shopPort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
-tg://proxy?server=www.prxtg.topPort:&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70@ProxyMTProto
-tg://proxy?server=proxtstar.livePort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
-tg://proxy?server=e3fand.fesgheli.co.uk.Port:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
-tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
-tg://proxy?server=galaxy.valencaroast.comPort:&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c67616c6178792e76616c656e6361726f6173742e636f6d@ProxyMTProto
-tg://proxy?server=—&port=443&secret=your
-tg://proxy?server=crestmIsT.velvetwindow.cc&port=8443&secret=eeaf7f6f53296502f28927ec2998b1e69363726573746d6973742e76656c76657477696e646f772e6363
-tg://proxy?server=UnknownPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
-tg://proxy?server=robin.brenktech.com&port=8443&secret=eed5333365c13229e0cc6430700259fb16726f62696e2e6272656e6b746563682e636f6d
 tg://proxy?server=85.133.219.41Port:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
 tg://proxy?server=oasissapphire.brenktech.comPort:&port=8443&secret=ee801b67c6a7ac77c031e32ba25b8381006f6173697373617070686972652e6272656e6b746563682e636f6d@ProxyMTProto
-tg://proxy?server=Rudmoain.co.uk.Port:&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d@ProxyMTProto
+tg://proxy?server=lAKe.heronglade.space&port=443&secret=eeaf7f6f53296502f28927ec2998b1e6936c616b652e6865726f6e676c6164652e7370616365
+tg://proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665
+tg://proxy?server=UnknownPort:&port=443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=crestmIsT.velvetwindow.cc&port=8443&secret=eeaf7f6f53296502f28927ec2998b1e69363726573746d6973742e76656c76657477696e646f772e6363
+tg://proxy?server=amber.dornavolt.comPort:&port=8443&secret=eeacef3237ee0e341cde2b41542daced31616d6265722e646f726e61766f6c742e636f6d@ProxyMTProto
+tg://proxy?server=sun.dornavolt.comPort:&port=8443&secret=eeacef3237ee0e341cde2b41542daced3173756e2e646f726e61766f6c742e636f6d@ProxyMTProto
+tg://proxy?server=65.109.147.39Port:&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0@ProxyMTProto
+tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
+tg://proxy?server=robin.brenktech.com&port=8443&secret=eed5333365c13229e0cc6430700259fb16726f62696e2e6272656e6b746563682e636f6d
+tg://proxy?server=UnknownPort:&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275@ProxyMTProto
+tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
+tg://proxy?server=e3fand.fesgheli.co.uk.Port:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=8443&secret=EERighJJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=auroravalley.brenktech.comPort:&port=8443&secret=ee801b67c6a7ac77c031e32ba25b8381006175726f726176616c6c65792e6272656e6b746563682e636f6d@ProxyMTProto
+tg://proxy?server=azure.valencaroast.comPort:&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c617a7572652e76616c656e6361726f6173742e636f6d@ProxyMTProto
+tg://proxy?server=www.prxtg.topPort:&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ@ProxyMTProto
+tg://proxy?server=figflora.brenktech.com&port=8443&secret=eed5333365c13229e0cc6430700259fb16666967666c6f72612e6272656e6b746563682e636f6d
+tg://proxy?server=top.fastprx.topPort:&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=443&secret=15b83ef5e77d275f178d060abf6abeca@ProxyMTProto
+tg://proxy?server=UnknownPort:&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d@ProxyMTProto
+tg://proxy?server=mobile.prxtg.topPort:&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70@ProxyMTProto
