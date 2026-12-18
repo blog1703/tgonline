@@ -1,4 +1,4 @@
-# Updated: 2026-12-18 02:02:23 (MSK)
+# Updated: 2026-12-18 04:56:32 (MSK)
 # Total proxies: 53
 # Sources: ProxyMTProto, TProxyRU
 
