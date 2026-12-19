@@ -11,7 +11,7 @@
 ## Свежие MTProto-серверы
 
 <!-- PROXIES_START -->
-Последнее обновление: **2026-12-19 02:00:22 (MSK)** | Всего в списке: **50**
+Последнее обновление: **2026-12-19 04:58:48 (MSK)** | Всего в списке: **50**
 
 | # | Сервер | Порт | Подключение |
 | :-: | :--- | :-: | :-: |
@@ -23,11 +23,11 @@
 | 6 | `matrixxx.wtf` | `443` | [Подключиться](https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466) |
 | 7 | `185.19.40.108` | `4455` | [Подключиться](https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09) |
 | 8 | `matrixxx.vip` | `443` | [Подключиться](https://t.me/proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970) |
-| 9 | `barsik.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c) |
+| 9 | `valenki.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
 | 10 | `85.133.196.60` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 11 | `kvas.kemerovo.online` | `8443` | [Подключиться](https://t.me/proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c) |
+| 11 | `barsik.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c) |
 | 12 | `85.133.196.55` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.55&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 13 | `valenki.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
+| 13 | `kvas.kemerovo.online` | `8443` | [Подключиться](https://t.me/proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c) |
 | 14 | `media.mkim.click` | `443` | [Подключиться](https://t.me/proxy?server=media.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b) |
 | 15 | `parts.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c) |
 | 16 | `media.kimt.click` | `443` | [Подключиться](https://t.me/proxy?server=media.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b) |
