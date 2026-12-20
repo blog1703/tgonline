@@ -11,40 +11,40 @@
 ## Свежие MTProto-серверы
 
 <!-- PROXIES_START -->
-Последнее обновление: **2026-12-20 19:51:00 (MSK)** | Всего в списке: **53**
+Последнее обновление: **2026-12-20 23:27:41 (MSK)** | Всего в списке: **50**
 
 | # | Сервер | Порт | Подключение |
 | :-: | :--- | :-: | :-: |
-| 1 | `media.mkim.click` | `443` | [Подключиться](https://t.me/proxy?server=media.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b) |
-| 2 | `media.davay.click` | `443` | [Подключиться](https://t.me/proxy?server=media.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b) |
-| 3 | `media.kimt.click` | `443` | [Подключиться](https://t.me/proxy?server=media.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b) |
-| 4 | `media.rabotaet.online` | `443` | [Подключиться](https://t.me/proxy?server=media.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65) |
-| 5 | `ir.closcloud.co.uk` | `8443` | [Подключиться](https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 6 | `barsik.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c) |
-| 7 | `im.dumaniltd.co.uk` | `8443` | [Подключиться](https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 8 | `valenki.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
-| 9 | `62.60.223.25` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.25&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 10 | `62.60.223.40` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 11 | `85.133.196.50` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.50&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 12 | `b-telega.shop` | `443` | [Подключиться](https://t.me/proxy?server=b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de622d74656c6567612e73686f70) |
-| 13 | `static.b-telega.shop` | `443` | [Подключиться](https://t.me/proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70) |
-| 14 | `hazel.dornavolt.com` | `8443` | [Подключиться](https://t.me/proxy?server=hazel.dornavolt.com&port=8443&secret=ee53ce4a3aa6e9ed665e3fe70723baced968617a656c2e646f726e61766f6c742e636f6d) |
-| 15 | `nyakawai.shop` | `443` | [Подключиться](https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) |
-| 16 | `haven.dornavolt.com` | `8443` | [Подключиться](https://t.me/proxy?server=haven.dornavolt.com&port=8443&secret=ee53ce4a3aa6e9ed665e3fe70723baced9686176656e2e646f726e61766f6c742e636f6d) |
-| 17 | `85.133.196.35` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 18 | `62.60.223.35` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 19 | `62.60.223.10` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 20 | `62.60.223.30` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 21 | `62.60.223.15` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.15&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 22 | `tg.veter-vpn.click` | `443` | [Подключиться](https://t.me/proxy?server=tg.veter-vpn.click&port=443&secret=83e8079788d28caf7f76b88e295ba451) |
-| 23 | `www.zone51.website` | `443` | [Подключиться](https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465) |
-| 24 | `www.zone51.online` | `443` | [Подключиться](https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65) |
-| 25 | `misthaven.valencaroast.com` | `8443` | [Подключиться](https://t.me/proxy?server=misthaven.valencaroast.com&port=8443&secret=eed242117f265be868ba9e8d247750b9626d697374686176656e2e76616c656e6361726f6173742e636f6d) |
-| 26 | `www.tgda.best` | `443` | [Подключиться](https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374) |
-| 27 | `baymeadow.valencaroast.com` | `8443` | [Подключиться](https://t.me/proxy?server=baymeadow.valencaroast.com&port=8443&secret=eed242117f265be868ba9e8d247750b9626261796d6561646f772e76616c656e6361726f6173742e636f6d) |
-| 28 | `matrixxx.vip` | `443` | [Подключиться](https://t.me/proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970) |
-| 29 | `85.133.196.60` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 30 | `matrixxx.wtf` | `443` | [Подключиться](https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466) |
+| 1 | `62.60.223.35` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 2 | `62.60.223.60` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 3 | `62.60.223.30` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 4 | `62.60.223.55` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 5 | `85.133.196.65` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 6 | `matrixxx.wtf` | `443` | [Подключиться](https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466) |
+| 7 | `objectpeak.org` | `443` | [Подключиться](https://t.me/proxy?server=objectpeak.org&port=443&secret=ee15d9244d7aa802e81b1736133fe059c5686f66662e7275) |
+| 8 | `matrixxx.vip` | `443` | [Подключиться](https://t.me/proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970) |
+| 9 | `edgespindle.org` | `443` | [Подключиться](https://t.me/proxy?server=edgespindle.org&port=443&secret=eebec6acb2a5464709485d7cbeedd8612b686f66662e7275) |
+| 10 | `62.60.223.10` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 11 | `cdnbarrel.org` | `443` | [Подключиться](https://t.me/proxy?server=cdnbarrel.org&port=443&secret=ee7e417407b715ff26d9fafff34e31a33b686f66662e7275) |
+| 12 | `62.60.223.15` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.15&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 13 | `iphone.sincevidaokthen.co.uk` | `443` | [Подключиться](https://t.me/proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872) |
+| 14 | `media.davay.click` | `443` | [Подключиться](https://t.me/proxy?server=media.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b) |
+| 15 | `roto.sincevidaokthen.co.uk` | `443` | [Подключиться](https://t.me/proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7) |
+| 16 | `media.rabotaet.online` | `443` | [Подключиться](https://t.me/proxy?server=media.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65) |
+| 17 | `melli.sincevidaokthen.co.uk` | `8443` | [Подключиться](https://t.me/proxy?server=melli.sincevidaokthen.co.uk&port=8443&secret=838619267a919dacbdef5e65f34a1043) |
+| 18 | `barsik.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c) |
+| 19 | `4x4.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c) |
+| 20 | `valenki.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
+| 21 | `62.60.223.25` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.25&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 22 | `parts.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c) |
+| 23 | `62.60.223.40` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 24 | `media.mkim.click` | `443` | [Подключиться](https://t.me/proxy?server=media.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b) |
+| 25 | `b-telega.shop` | `443` | [Подключиться](https://t.me/proxy?server=b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de622d74656c6567612e73686f70) |
+| 26 | `media.kimt.click` | `443` | [Подключиться](https://t.me/proxy?server=media.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b) |
+| 27 | `static.b-telega.shop` | `443` | [Подключиться](https://t.me/proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70) |
+| 28 | `85.133.219.36` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.219.36&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 29 | `hazel.dornavolt.com` | `8443` | [Подключиться](https://t.me/proxy?server=hazel.dornavolt.com&port=8443&secret=ee53ce4a3aa6e9ed665e3fe70723baced968617a656c2e646f726e61766f6c742e636f6d) |
+| 30 | `85.133.219.16` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 <!-- PROXIES_END -->
 
 > Если ссылка `t.me` не открывается в браузере вашего провайдера, воспользуйтесь [веб-интерфейсом](https://blog1703.github.io/tgonline/) — там выдаются прямые ссылки `tg://proxy`.
