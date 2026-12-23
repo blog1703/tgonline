@@ -11,7 +11,7 @@
 ## Свежие MTProto-серверы
 
 <!-- PROXIES_START -->
-Последнее обновление: **2026-12-23 01:17:03 (MSK)** | Всего в списке: **61**
+Последнее обновление: **2026-12-23 05:43:16 (MSK)** | Всего в списке: **61**
 
 | # | Сервер | Порт | Подключение |
 | :-: | :--- | :-: | :-: |
@@ -29,11 +29,11 @@
 | 12 | `media.rabotaet.online` | `443` | [Подключиться](https://t.me/proxy?server=media.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65) |
 | 13 | `freeconnect.lol` | `443` | [Подключиться](https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) |
 | 14 | `62.60.223.55` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 15 | `62.60.223.25` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.25&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 15 | `85.133.196.50` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.50&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 16 | `62.60.223.60` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 17 | `62.60.223.40` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 17 | `62.60.223.25` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.25&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 18 | `parts.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c) |
-| 19 | `85.133.196.50` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.50&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 19 | `62.60.223.40` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 20 | `barsik.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c) |
 | 21 | `85.133.196.60` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 22 | `85.133.196.55` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.55&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
