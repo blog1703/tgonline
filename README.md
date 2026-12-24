@@ -11,7 +11,7 @@
 ## Свежие MTProto-серверы
 
 <!-- PROXIES_START -->
-Последнее обновление: **2026-12-24 01:01:25 (MSK)** | Всего в списке: **46**
+Последнее обновление: **2026-12-24 05:51:43 (MSK)** | Всего в списке: **46**
 
 | # | Сервер | Порт | Подключение |
 | :-: | :--- | :-: | :-: |
@@ -33,8 +33,8 @@
 | 16 | `barsik.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c) |
 | 17 | `media.rabotaet.online` | `443` | [Подключиться](https://t.me/proxy?server=media.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65) |
 | 18 | `b-telega.shop` | `443` | [Подключиться](https://t.me/proxy?server=b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de622d74656c6567612e73686f70) |
-| 19 | `static.b-telega.shop` | `443` | [Подключиться](https://t.me/proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70) |
-| 20 | `4x4.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c) |
+| 19 | `4x4.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c) |
+| 20 | `static.b-telega.shop` | `443` | [Подключиться](https://t.me/proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70) |
 | 21 | `62.60.223.65` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.65&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 22 | `brookcrystal.dornavolt.com` | `8443` | [Подключиться](https://t.me/proxy?server=brookcrystal.dornavolt.com&port=8443&secret=ee6c11739d793b35cf4fedeec7564dbd1462726f6f6b6372797374616c2e646f726e61766f6c742e636f6d) |
 | 23 | `pebble.dornavolt.com` | `8443` | [Подключиться](https://t.me/proxy?server=pebble.dornavolt.com&port=8443&secret=ee6c11739d793b35cf4fedeec7564dbd14706562626c652e646f726e61766f6c742e636f6d) |
