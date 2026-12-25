@@ -11,17 +11,17 @@
 ## Свежие MTProto-серверы
 
 <!-- PROXIES_START -->
-Последнее обновление: **2026-12-25 01:06:06 (MSK)** | Всего в списке: **41**
+Последнее обновление: **2026-12-25 05:42:02 (MSK)** | Всего в списке: **41**
 
 | # | Сервер | Порт | Подключение |
 | :-: | :--- | :-: | :-: |
 | 1 | `www.prxtg.top` | `443` | [Подключиться](https://t.me/proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70) |
 | 2 | `k7.prxtg.top` | `8443` | [Подключиться](https://t.me/proxy?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70) |
-| 3 | `valenki.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
+| 3 | `bogatyr.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
 | 4 | `62.60.223.125` | `8443` | [Подключиться](https://t.me/proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 5 | `bogatyr.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
+| 5 | `barsik.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c) |
 | 6 | `85.133.196.125` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 7 | `barsik.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c) |
+| 7 | `valenki.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
 | 8 | `parts.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c) |
 | 9 | `45.94.31.200` | `443` | [Подключиться](https://t.me/proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 10 | `45.94.31.240` | `443` | [Подключиться](https://t.me/proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ) |
