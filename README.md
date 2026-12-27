@@ -11,7 +11,7 @@
 ## Свежие MTProto-серверы
 
 <!-- PROXIES_START -->
-Последнее обновление: **2026-12-27 02:24:26 (MSK)** | Всего в списке: **39**
+Последнее обновление: **2026-12-27 05:43:23 (MSK)** | Всего в списке: **39**
 
 | # | Сервер | Порт | Подключение |
 | :-: | :--- | :-: | :-: |
@@ -29,11 +29,11 @@
 | 12 | `barsik.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c) |
 | 13 | `menu.cedarbakes.com` | `8443` | [Подключиться](https://t.me/proxy?server=menu.cedarbakes.com&port=8443&secret=ee5a456b6f1e0fe215d03fe8e5309b348d6f616b2e74617276656e6c6f6769632e636f6d) |
 | 14 | `valenki.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
-| 15 | `178.105.210.70` | `8443` | [Подключиться](https://t.me/proxy?server=178.105.210.70&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 15 | `178.105.218.155` | `8443` | [Подключиться](https://t.me/proxy?server=178.105.218.155&port=8443&secret=104462821249bd7ac519130220c25d09) |
 | 16 | `bogatyr.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
-| 17 | `178.105.221.129` | `8443` | [Подключиться](https://t.me/proxy?server=178.105.221.129&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 17 | `178.105.210.70` | `8443` | [Подключиться](https://t.me/proxy?server=178.105.210.70&port=8443&secret=104462821249bd7ac519130220c25d09) |
 | 18 | `online.prxtg.top` | `443` | [Подключиться](https://t.me/proxy?server=online.prxtg.top&port=443&secret=eeb0e34b2c1bef72ac06b44351571b978e6f6e6c696e652e70727874672e746f70) |
-| 19 | `178.105.218.155` | `8443` | [Подключиться](https://t.me/proxy?server=178.105.218.155&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 19 | `178.105.221.129` | `8443` | [Подключиться](https://t.me/proxy?server=178.105.221.129&port=8443&secret=104462821249bd7ac519130220c25d09) |
 | 20 | `www.prxtg.top` | `443` | [Подключиться](https://t.me/proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70) |
 | 21 | `62.60.223.125` | `8443` | [Подключиться](https://t.me/proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 22 | `85.133.196.125` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
