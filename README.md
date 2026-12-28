@@ -11,7 +11,7 @@
 ## Свежие MTProto-серверы
 
 <!-- PROXIES_START -->
-Последнее обновление: **2026-12-28 00:14:51 (MSK)** | Всего в списке: **44**
+Последнее обновление: **2026-12-28 04:28:40 (MSK)** | Всего в списке: **44**
 
 | # | Сервер | Порт | Подключение |
 | :-: | :--- | :-: | :-: |
@@ -23,11 +23,11 @@
 | 6 | `62.60.223.40` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 7 | `top.fastprx.top` | `443` | [Подключиться](https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275) |
 | 8 | `valenki.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
-| 9 | `138.199.196.8` | `8443` | [Подключиться](https://t.me/proxy?server=138.199.196.8&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
+| 9 | `138.199.220.230` | `8443` | [Подключиться](https://t.me/proxy?server=138.199.220.230&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
 | 10 | `bogatyr.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
-| 11 | `138.199.216.233` | `8443` | [Подключиться](https://t.me/proxy?server=138.199.216.233&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
+| 11 | `138.199.196.8` | `8443` | [Подключиться](https://t.me/proxy?server=138.199.196.8&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
 | 12 | `www.prxtg.top` | `443` | [Подключиться](https://t.me/proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70) |
-| 13 | `138.199.220.230` | `8443` | [Подключиться](https://t.me/proxy?server=138.199.220.230&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
+| 13 | `138.199.216.233` | `8443` | [Подключиться](https://t.me/proxy?server=138.199.216.233&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
 | 14 | `62.60.223.75` | `8443` | [Подключиться](https://t.me/proxy?server=62.60.223.75&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 15 | `cakes.cedarbakes.com` | `8443` | [Подключиться](https://t.me/proxy?server=cakes.cedarbakes.com&port=8443&secret=eedbd5bef60e6d051f2b71cc546fa82ed06f616b2e74617276656e6c6f6769632e636f6d) |
 | 16 | `catalog.tamarwood.com` | `8443` | [Подключиться](https://t.me/proxy?server=catalog.tamarwood.com&port=8443&secret=eedbd5bef60e6d051f2b71cc546fa82ed0616c646572706174682e6272656e6b746563682e636f6d) |
