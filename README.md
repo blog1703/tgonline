@@ -11,40 +11,40 @@
 ## Свежие MTProto-серверы
 
 <!-- PROXIES_START -->
-Последнее обновление: **2026-12-30 15:41:43 (MSK)** | Всего в списке: **39**
+Последнее обновление: **2026-12-30 23:02:47 (MSK)** | Всего в списке: **56**
 
 | # | Сервер | Порт | Подключение |
 | :-: | :--- | :-: | :-: |
-| 1 | `harvest.quincebarn.com` | `8443` | [Подключиться](https://t.me/proxy?server=harvest.quincebarn.com&port=8443&secret=ee4717fc62204565bed96635e6dedec6df72697665722e6b657374726f627974652e636f6d) |
-| 2 | `max.fastprx.top` | `443` | [Подключиться](https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275) |
-| 3 | `crust.lanternloaf.com` | `8443` | [Подключиться](https://t.me/proxy?server=crust.lanternloaf.com&port=8443&secret=ee4717fc62204565bed96635e6dedec6df6865617468706174682e646f726e61766f6c742e636f6d) |
-| 4 | `boost.fastprx.top` | `443` | [Подключиться](https://t.me/proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70) |
-| 5 | `45.94.31.200` | `443` | [Подключиться](https://t.me/proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 6 | `62.60.223.125` | `8443` | [Подключиться](https://t.me/proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 7 | `45.94.31.240` | `443` | [Подключиться](https://t.me/proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 8 | `85.133.196.125` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 9 | `185.19.40.108` | `4455` | [Подключиться](https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09) |
-| 10 | `top.fastprx.top` | `443` | [Подключиться](https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275) |
-| 11 | `mobile.prxtg.top` | `443` | [Подключиться](https://t.me/proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70) |
-| 12 | `www.prxtg.top` | `443` | [Подключиться](https://t.me/proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70) |
-| 13 | `138.199.220.230` | `8443` | [Подключиться](https://t.me/proxy?server=138.199.220.230&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 14 | `62.60.223.80` | `8443` | [Подключиться](https://t.me/proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 15 | `138.199.216.233` | `8443` | [Подключиться](https://t.me/proxy?server=138.199.216.233&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 16 | `85.133.196.85` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 17 | `178.105.218.155` | `8443` | [Подключиться](https://t.me/proxy?server=178.105.218.155&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 18 | `zzzzzzzzzzzzzzzz.top` | `443` | [Подключиться](https://t.me/proxy?server=zzzzzzzzzzzzzzzz.top&port=443&secret=ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70) |
-| 19 | `studio.harborkiln.com` | `8443` | [Подключиться](https://t.me/proxy?server=studio.harborkiln.com&port=8443&secret=ee304d074c1b2e231bf22657df43a0bd9262617972696467652e76616c656e6361726f6173742e636f6d) |
-| 20 | `xxxxxxxxxxxxxx.top` | `443` | [Подключиться](https://t.me/proxy?server=xxxxxxxxxxxxxx.top&port=443&secret=ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70) |
-| 21 | `recipes.orchardloaf.com` | `8443` | [Подключиться](https://t.me/proxy?server=recipes.orchardloaf.com&port=8443&secret=ee304d074c1b2e231bf22657df43a0bd926d69737472696467652e76616c656e6361726f6173742e636f6d) |
-| 22 | `kitty.murka.fun` | `443` | [Подключиться](https://t.me/proxy?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
-| 23 | `cakes.cedarbakes.com` | `8443` | [Подключиться](https://t.me/proxy?server=cakes.cedarbakes.com&port=8443&secret=eebfa51c6df79b8b6e88757b06c07b94b86f616b2e74617276656e6c6f6769632e636f6d) |
-| 24 | `chak-chak.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
-| 25 | `delivery.tamarwood.com` | `8443` | [Подключиться](https://t.me/proxy?server=delivery.tamarwood.com&port=8443&secret=eebfa51c6df79b8b6e88757b06c07b94b8616c646572706174682e6272656e6b746563682e636f6d) |
-| 26 | `95-217-1-204.nip.io` | `443` | [Подключиться](https://t.me/proxy?server=95-217-1-204.nip.io&port=443&secret=ddbb534a4866e44d0e7cbb1b1d9cf0165a7777772e636c6f7564666c6172652e636f6d) |
-| 27 | `im.dumaniltd.co.uk` | `8443` | [Подключиться](https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 28 | `ir.closcloud.co.uk` | `8443` | [Подключиться](https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 29 | `nyakawai.shop` | `443` | [Подключиться](https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) |
-| 30 | `85.133.219.116` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.219.116&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 1 | `85.133.219.136` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.219.136&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 2 | `pr.6ml.ir` | `443` | [Подключиться](https://t.me/proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b) |
+| 3 | `pastry.lanternloaf.com` | `8443` | [Подключиться](https://t.me/proxy?server=pastry.lanternloaf.com&port=8443&secret=eea4aa4dfde86dffb0ebcd0e0974c6ec8c6865617468706174682e646f726e61766f6c742e636f6d) |
+| 4 | `my.1py.ir` | `443` | [Подключиться](https://t.me/proxy?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b) |
+| 5 | `orchard.quincebarn.com` | `8443` | [Подключиться](https://t.me/proxy?server=orchard.quincebarn.com&port=8443&secret=eea4aa4dfde86dffb0ebcd0e0974c6ec8c72697665722e6b657374726f627974652e636f6d) |
+| 6 | `tvoi.click` | `443` | [Подключиться](https://t.me/proxy?server=tvoi.click&port=443&secret=eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b) |
+| 7 | `gallery.harborkiln.com` | `8443` | [Подключиться](https://t.me/proxy?server=gallery.harborkiln.com&port=8443&secret=ee1cf90b2f4797f2b28f4a5a1a90116fb962617972696467652e76616c656e6361726f6173742e636f6d) |
+| 8 | `vseti.lol` | `443` | [Подключиться](https://t.me/proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c) |
+| 9 | `bread.orchardloaf.com` | `8443` | [Подключиться](https://t.me/proxy?server=bread.orchardloaf.com&port=8443&secret=ee1cf90b2f4797f2b28f4a5a1a90116fb96d69737472696467652e76616c656e6361726f6173742e636f6d) |
+| 10 | `online.prxtg.top` | `443` | [Подключиться](https://t.me/proxy?server=online.prxtg.top&port=443&secret=eeb0e34b2c1bef72ac06b44351571b978e6f6e6c696e652e70727874672e746f70) |
+| 11 | `dns.speed-benz.co.uk` | `8443` | [Подключиться](https://t.me/proxy?server=dns.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 12 | `puot.mozitop.co.uk` | `8443` | [Подключиться](https://t.me/proxy?server=puot.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 13 | `premium.speed-benz.co.uk` | `8443` | [Подключиться](https://t.me/proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 14 | `mio.mozitop.co.uk` | `8443` | [Подключиться](https://t.me/proxy?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 15 | `ving.mozitop.co.uk` | `8443` | [Подключиться](https://t.me/proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 16 | `mobile.prxtg.top` | `443` | [Подключиться](https://t.me/proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70) |
+| 17 | `jams.quincebarn.com` | `8443` | [Подключиться](https://t.me/proxy?server=jams.quincebarn.com&port=8443&secret=eef784e8797744f338084d4401fe3f7eac72697665722e6b657374726f627974652e636f6d) |
+| 18 | `62.60.223.105` | `8443` | [Подключиться](https://t.me/proxy?server=62.60.223.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 19 | `buns.lanternloaf.com` | `8443` | [Подключиться](https://t.me/proxy?server=buns.lanternloaf.com&port=8443&secret=eef784e8797744f338084d4401fe3f7eac6865617468706174682e646f726e61766f6c742e636f6d) |
+| 20 | `85.133.196.105` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 21 | `cafe.orchardloaf.com` | `8443` | [Подключиться](https://t.me/proxy?server=cafe.orchardloaf.com&port=8443&secret=ee22df97a1280e366d62e39f70bb900df66d69737472696467652e76616c656e6361726f6173742e636f6d) |
+| 22 | `max.fastprx.top` | `443` | [Подключиться](https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275) |
+| 23 | `ceramics.harborkiln.com` | `8443` | [Подключиться](https://t.me/proxy?server=ceramics.harborkiln.com&port=8443&secret=ee22df97a1280e366d62e39f70bb900df662617972696467652e76616c656e6361726f6173742e636f6d) |
+| 24 | `boost.fastprx.top` | `443` | [Подключиться](https://t.me/proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70) |
+| 25 | `top.fastprx.top` | `443` | [Подключиться](https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275) |
+| 26 | `62.60.223.125` | `8443` | [Подключиться](https://t.me/proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 27 | `85.133.196.130` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.130&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 28 | `85.133.196.125` | `8443` | [Подключиться](https://t.me/proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 29 | `62.60.223.115` | `8443` | [Подключиться](https://t.me/proxy?server=62.60.223.115&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 30 | `orders.cedarbakes.com` | `8443` | [Подключиться](https://t.me/proxy?server=orders.cedarbakes.com&port=8443&secret=ee3b38e3283f0d588bb963852e642fd0ac6f616b2e74617276656e6c6f6769632e636f6d) |
 <!-- PROXIES_END -->
 
 > Если ссылка `t.me` не открывается в браузере вашего провайдера, воспользуйтесь [веб-интерфейсом](https://blog1703.github.io/tgonline/) — там выдаются прямые ссылки `tg://proxy`.
