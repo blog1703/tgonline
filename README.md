@@ -11,7 +11,7 @@
 ## Свежие MTProto-серверы
 
 <!-- PROXIES_START -->
-Последнее обновление: **2027-01-01 01:28:22 (MSK)** | Всего в списке: **47**
+Последнее обновление: **2027-01-01 06:04:22 (MSK)** | Всего в списке: **47**
 
 | # | Сервер | Порт | Подключение |
 | :-: | :--- | :-: | :-: |
@@ -30,10 +30,10 @@
 | 13 | `premium.speed-benz.co.uk` | `8443` | [Подключиться](https://t.me/proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
 | 14 | `62.60.223.45` | `8080` | [Подключиться](https://t.me/proxy?server=62.60.223.45&port=8080&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 15 | `tvoi.click` | `443` | [Подключиться](https://t.me/proxy?server=tvoi.click&port=443&secret=eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b) |
-| 16 | `vseti.lol` | `443` | [Подключиться](https://t.me/proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c) |
-| 17 | `chak-chak.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
-| 18 | `62.60.223.170` | `8443` | [Подключиться](https://t.me/proxy?server=62.60.223.170&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 19 | `novii-god.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=novii-god.subaru-volga.com&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
+| 16 | `chak-chak.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
+| 17 | `vseti.lol` | `443` | [Подключиться](https://t.me/proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c) |
+| 18 | `novii-god.subaru-volga.com` | `443` | [Подключиться](https://t.me/proxy?server=novii-god.subaru-volga.com&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
+| 19 | `62.60.223.170` | `8443` | [Подключиться](https://t.me/proxy?server=62.60.223.170&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 20 | `valenki.kemerovo.online` | `443` | [Подключиться](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
 | 21 | `vseti.cfd` | `443` | [Подключиться](https://t.me/proxy?server=vseti.cfd&port=443&secret=ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664) |
 | 22 | `pr.6ml.ir` | `443` | [Подключиться](https://t.me/proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b) |
